@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Pagina de venta de cafe" />
+    <title>Cafeteria the daily grind</title>
+  </head>
+  <body>
+    <form>
+      <fieldset>
+        <legend>¡Contactanos!</legend>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required />
+        <br /><br />
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+        <br /><br />
+        <label for="telefono">Telefono</label>
+        <input type="tel" id="telefono" name="telefono" required />
+        <br /><br />
+        <label for="tipoConsulta">Tipo de consulta</label>
+        <select id="tipoConsulta" name="tipoConsulta">
+          <option value="vacio"></option>
+          <option value="Consulta1">Consulta 1</option>
+          <option value="Consulta2">Consulta 2</option>
+          <option value="Consulta3">Consulta 3</option>
+        </select>
+        <br /><br />
+        <label for="mensaje">Mensaje</label>
+        <br />
+        <textarea
+          type="text"
+          id="mensaje"
+          name="mensaje"
+          rows="5"
+          cols="20"
+        ></textarea>
+      </fieldset>
+      <br />
+      <label>
+        <input type="checkbox" id="checkBox1" value="checkBox1" />
+        Acepte las politicas de privacidad marcando la casilla.
+      </label>
+      <br /><br />
+    </form>
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpiar</button>
+    <br /><br />
+
+    <!--Tabla con el menu de la cafeteria -->
+    <table border="3">
+      <caption>
+        Menu de la Cafeteria
+      </caption>
+      <thead>
+        <tr>
+          <th scope="colgroup" colspan="3">Bebidas Calientes</th>
+          <th scope="colgroup" colspan="3">Bebidas Frias</th>
+          <th scope="colgroup" colspan="3">Postres</th>
+          <th scope="colgroup" colspan="3">Postres</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>Producto</th>
+          <th>Descripcion</th>
+          <th>Precio</th>
+
+          <th>Producto</th>
+          <th>Descripcion</th>
+          <th>Precio</th>
+
+          <th>Producto</th>
+          <th>Descripcion</th>
+          <th>Precio</th>
+
+          <th>Producto</th>
+          <th>Descripcion</th>
+          <th>Precio</th>
+        </tr>
+        <tr>
+          <td>Cafe</td>
+          <td>Cafe en tasa</td>
+          <td>$5</td>
+
+          <td>Jugo</td>
+          <td>jugo en caja</td>
+          <td>$6</td>
+
+          <td>pastel</td>
+          <td>pastel en caja</td>
+          <td>$9</td>
+
+          <td>papas</td>
+          <td>Margarita</td>
+          <td>$3</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
