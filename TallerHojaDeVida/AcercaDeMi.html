@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hoja de vida.</title>
+    <meta name="description" content="Primera hoja de vida en HTML5" />
+    <meta name="author" content="Juan" />
+    <meta
+      name="keywords"
+      content="html5, semantica, accesibilidad, desarrollo web, tablas, formularios, validacion"
+    />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="primerTaller.html">Inicio</a></li>
+          <li><a href="AcercaDeMi.html">Acerca de mi</a></li>
+          <li><a href="Proyectos.html">Proyectos</a></li>
+          <li><a href="FormContacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <img
+          src="FotoDePerfil.jpg"
+          alt="Es una foto vieja xd"
+          width="200"
+          height="200"
+        />
+        <h1>Acerca de mi</h1>
+        <p>
+          Soy un estudiante de ingeniería de software con experiencia entornos
+          bilingüe en el sector logístico y en servicio al clientes, me apasiona
+          el campo de la programación y la automatización de procesos por el aprendizaje continuo.
+        </p>
+      </section>
+    </main>
+
+    <section id="tabla">
+      <table border="1">
+        <caption>
+          Habilidades
+        </caption>
+
+        <thead>
+          <tr>
+            <th id="producto" scope="col">Soft skills</th>
+            <th id="descripcion" scope="col">Hard skills</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td headers="producto">Comunicacion asertiva</td>
+            <td headers="descripcion">Java</td>
+          </tr>
+          <tr>
+            <td>pro-actividad</td>
+            <td>SQL</td>
+          </tr>
+
+          <tr>
+            <td>Trabajo en equipo</td>
+            <td>Git/gitHub</td>
+          </tr>
+          <tr>
+            <td>Pensamiento critico</td>
+            <td>n8n</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      <hr />
+      <p>&copy; Juan Pablo Diaz Rodriguez. Todos los derechos reservados.</p>
+      <p>
+        <a href="#privacidad">Política de Privacidad</a> |
+        <a href="#terminos">Términos de Servicio</a>
+      </p>
+    </footer>
+  </body>
+</html>
